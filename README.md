@@ -1,15 +1,53 @@
-![App Brewery Banner](https://github.com/londonappbrewery/Images/blob/master/AppBreweryBanner.png)
+# Destini Challenge (Flutter)
 
+> A polished “choose your own adventure” demo app built to demonstrate clean architecture, state management, and branching story navigation in Flutter.
 
-# Destini 🤔
+---
 
-## Our Goal
+## ✅ Overview
 
-In this challenge, you will be building a choose your own adventure game like Bandersnatch. In the process, you should apply your knowledge from the last module (Quizzler) to use Dart OOP principles to build a well organised project.
+Destini is a small Flutter application that presents a story in which the user makes choices that affect the narrative path. It is designed for clarity, simplicity, and easy extensibility.
 
-![Finished App](https://github.com/londonappbrewery/Images/blob/master/Destini.gif)
+## 🚀 Quick Start
 
+### Prerequisites
+- Flutter SDK (stable channel)
+- Android Studio (Android) or Xcode (iOS)
+- A device/emulator or simulator
 
->This is a companion project to The App Brewery's Complete Flutter Development Bootcamp, check out the full course at [www.appbrewery.co](https://www.appbrewery.co/)
+### Run Locally
 
-![End Banner](https://github.com/londonappbrewery/Images/blob/master/readme-end-banner.png)
+```bash
+flutter pub get
+flutter run
+```
+
+> Tip: Use `flutter devices` to list available targets.
+
+---
+
+## 📁 Project Structure
+
+- `lib/main.dart` — app entry point and UI wiring
+- `lib/story.dart` — story model
+- `lib/story_brain.dart` — story progression logic
+
+---
+
+## ✨ Features
+
+- Branching story paths (multiple endings)
+- Minimal UI focused on narrative flow
+- Easy to extend with new story nodes
+
+---
+
+## 🛠️ Customization
+
+To add new story branches, update the story list in `lib/story_brain.dart` with additional `Story` objects. Each `Story` contains a prompt and two choice options.
+
+---
+
+## 📌 Notes
+
+This project is intended as a simple coding challenge submission; it favors readability and maintainability over platform-specific polish.
